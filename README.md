@@ -33,6 +33,7 @@ users, products, and bidding details, ensuring fair and real-time bidding.
 👉 The Online Attendance System is a Python-based application designed to manage
 and record student attendance digitally. It allows teachers/admins to mark
 attendance and view attendance records efficiently. 
+
 👉 Tech Used :Python, File Handling, Data Structures, Functions, Control Statements
 
 

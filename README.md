@@ -1,5 +1,5 @@
 ## Hi there 👋
-# Hi 👋, I'm Aditya Kumar
+#  I'm Aditya Kumar
 
 💻 Computer Science Student | Python Developer  
 📊 Specialization: Data Science  
